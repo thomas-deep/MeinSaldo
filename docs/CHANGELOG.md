@@ -4,6 +4,26 @@ Reverse-chronologisch — neueste zuerst.
 
 ## Unveröffentlicht
 
+## v0.6.1 — Sicherheits- und Dependency-Updates (2026-12-01)
+
+### Abhängigkeiten
+
+- **Next.js 16.2.6 → 16.4.6**, `eslint-config-next` 16.4.6,
+  **React/React-DOM 19.2.4 → 19.3.1**.
+- Minor-/Patch-Updates innerhalb der bestehenden Major-Versionen, u. a.
+  Zod 4.6.7, Recharts 3.11.3, better-sqlite3 12.11.1, lucide-react 1.85.0,
+  date-fns 4.4.0, PapaParse 5.7.1, Tailwind 4.3.5, Vitest 4.1.12.
+- `npm audit` meldet **0 Lücken** (vorher 23, davon 2 kritisch und 9 hoch,
+  u. a. in `next`, `zod`, `sharp`, `vite`, `postcss`, `cross-spawn`).
+- Major-Updates (TypeScript 7, ESLint 10, Vitest 5, better-sqlite3 13)
+  bewusst zurückgestellt.
+
+### Release
+
+- v0.6.0 wurde ohne Git-Tag veröffentlicht, daher blieb das GHCR-Image
+  `:latest` auf 0.5.0. Mit dem Tag `v0.6.1` zeigt `:latest` wieder auf
+  den aktuellen Stand.
+
 ## v0.6.0 — Menge × Preis für Vermögensposten (2026-09-01)
 
 ### Vermögen
